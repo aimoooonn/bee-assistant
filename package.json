@@ -1,0 +1,31 @@
+{
+  "name": "desktop-pet-assistant",
+  "version": "1.0.0",
+  "description": "",
+  "main": "main.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "electron ."
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@google/genai": "^3.9.0",
+    "dotenv": "^18.0.10",
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "electron-builder": "^26.18.0",
+    "electron": "^33.4.11"
+  },
+  "build": {
+    "appId": "com.aims.beeassistant",
+    "productName": "Bee Assistant",
+    "win": {
+      "target": "portable",
+      "artifactName": "BeeAssistant.exe"
+    }
+  }
+}

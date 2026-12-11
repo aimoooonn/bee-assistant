@@ -1,0 +1,15 @@
+========================================
+   BEE & AXOLOTL DESKTOP ASSISTANT
+========================================
+
+CONTROLS:
+- Single-Click (1 tap) : Ask Bee/Axolotl anything (she reads your screen!)
+- Click & Drag         : Move her anywhere on your desktop
+- Double-Click         : Pet her (pink blush cheeks, squint eyes, hearts & spin)
+- Right-Click          : Open menu (Switch Bee <-> Axolotl, Check Screen, Controls, Quit)
+- Ctrl + Alt + B       : On / Off switch (hide or summon her anytime)
+
+FIRST-TIME SETUP (if asked for an API key):
+1. Go to https://aistudio.google.com/apikey and sign in with Google.
+2. Click "Create API key" (keep it on Default Gemini Project) and copy it.
+3. Paste it into the box under the Bee and press Enter!
